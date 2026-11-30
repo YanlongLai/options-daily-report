@@ -1,11 +1,11 @@
 {
-  "hash": "e874fbdd1aeb684d9921ff4ba6f51d3580e02bc91da32033b0b51806b508a2d2",
+  "hash": "aa87f4d265c03010b31d9bfa74e8e6572e4bf779bb529ed4c4fb18f2953ad784",
   "schema_version": "1.4.0",
   "report_date": "2026-11-30",
-  "generated_at_utc": "2026-11-30T17:45:33Z",
-  "publication_slot": "options-20261130t0940",
+  "generated_at_utc": "2026-11-30T18:45:37Z",
+  "publication_slot": "options-20261130t1040",
   "publication_revision": 1,
-  "publication_run_id": "0721b751-a40f-4ba5-9eb3-1d53e9423524",
-  "data_url_v2": "dashboard/data-e874fbdd1aeb.json",
+  "publication_run_id": "4586f012-d05a-4aa8-bc28-89b6265b1a20",
+  "data_url_v2": "dashboard/data-aa87f4d265c0.json",
   "data_url": "https://raw.githubusercontent.com/YanlongLai/options-daily-report/main/dashboard/data.json"
 }
