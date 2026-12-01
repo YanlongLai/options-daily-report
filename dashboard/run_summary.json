@@ -1,7 +1,7 @@
 {
-  "run_id": "7369c91c-0e80-468f-aabd-09b159a9807b",
-  "started_at": "2026-12-01T14:40:25.170408+00:00",
-  "finished_at": "2026-12-01T14:45:04.880250+00:00",
+  "run_id": "687fce17-d86c-428a-b62a-a37047b601f5",
+  "started_at": "2026-12-01T15:40:23.988298+00:00",
+  "finished_at": "2026-12-01T15:44:56.270438+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -97,30 +97,30 @@
   "ai_commentary_count": 2,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 10,
+    "lazy_score": 11,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.5,
+      "self_ref_miss_rate": 0.556,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.028,
+      "anchor_miss_rate": 0.0,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
     "validation_rejects": 0,
     "vip": {
       "status": "pass",
-      "lazy_score": 10,
+      "lazy_score": 11,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.5,
+        "self_ref_miss_rate": 0.556,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.028,
+        "anchor_miss_rate": 0.0,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -259,10 +259,10 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 9,
-      "p50_duration_ms": 18053.537,
-      "p95_duration_ms": 32278.259,
-      "max_duration_ms": 33328.199,
+      "count": 8,
+      "p50_duration_ms": 17374.7,
+      "p95_duration_ms": 27097.734,
+      "max_duration_ms": 28253.33,
       "timeouts": 0
     },
     "budget_exhausted": false,
