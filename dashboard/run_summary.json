@@ -1,7 +1,7 @@
 {
-  "run_id": "90c2599d-a350-4a64-a98f-7d524a86b98c",
-  "started_at": "2026-12-02T19:40:23.535805+00:00",
-  "finished_at": "2026-12-02T19:46:27.760758+00:00",
+  "run_id": "9220bf1a-d632-44cd-bb5d-df3d1070e632",
+  "started_at": "2026-12-02T20:40:25.900561+00:00",
+  "finished_at": "2026-12-02T20:45:57.744852+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -105,7 +105,7 @@
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.444,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.056,
+      "anchor_miss_rate": 0.083,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -120,7 +120,7 @@
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.444,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.056,
+        "anchor_miss_rate": 0.083,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -259,10 +259,10 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 9,
-      "p50_duration_ms": 32624.01,
-      "p95_duration_ms": 59409.611,
-      "max_duration_ms": 60142.889,
+      "count": 10,
+      "p50_duration_ms": 26279.986,
+      "p95_duration_ms": 41279.543,
+      "max_duration_ms": 41990.01,
       "timeouts": 0
     },
     "budget_exhausted": false,
