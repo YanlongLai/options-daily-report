@@ -1,7 +1,7 @@
 {
-  "run_id": "7913269e-2eaa-41a8-941b-111b603211ac",
-  "started_at": "2026-12-08T15:40:25.808859+00:00",
-  "finished_at": "2026-12-08T15:45:32.443413+00:00",
+  "run_id": "05d7c252-171d-4989-8831-fd4d2c861089",
+  "started_at": "2026-12-08T16:40:24.798183+00:00",
+  "finished_at": "2026-12-08T16:45:52.363807+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -259,16 +259,16 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 8,
-      "p50_duration_ms": 22014.664,
-      "p95_duration_ms": 25738.501,
-      "max_duration_ms": 26182.864,
+      "count": 11,
+      "p50_duration_ms": 27609.292,
+      "p95_duration_ms": 32793.985,
+      "max_duration_ms": 33095.747,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
+    "fallback_batches": 4,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
@@ -307,9 +307,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 59,
+    "misses": 30,
+    "writes": 30,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -317,12 +317,10 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "warn",
+    "status": "pass",
     "would_block": false,
     "block_reasons": [],
-    "counts": {
-      "source_disagreement": 1
-    },
+    "counts": {},
     "expected_session": "2026-12-08",
     "previous_report_date": "2026-12-08",
     "config_problem": null
