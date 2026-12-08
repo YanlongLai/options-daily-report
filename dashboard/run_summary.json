@@ -1,7 +1,7 @@
 {
-  "run_id": "3603a0fb-727e-4b2b-bd6d-bbfcce390aae",
-  "started_at": "2026-12-07T20:40:24.330851+00:00",
-  "finished_at": "2026-12-07T20:49:22.354123+00:00",
+  "run_id": "cf63f756-0ce1-448b-9e81-14d078197718",
+  "started_at": "2026-12-08T14:40:26.592684+00:00",
+  "finished_at": "2026-12-08T14:46:06.577918+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -97,30 +97,30 @@
   "ai_commentary_count": 2,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 9,
+    "lazy_score": 14,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.444,
+      "self_ref_miss_rate": 0.694,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.028,
+      "anchor_miss_rate": 0.0,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
     "validation_rejects": 0,
     "vip": {
       "status": "pass",
-      "lazy_score": 9,
+      "lazy_score": 14,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.444,
+        "self_ref_miss_rate": 0.694,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.028,
+        "anchor_miss_rate": 0.0,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -259,23 +259,19 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 12,
-      "p50_duration_ms": 51485.11,
-      "p95_duration_ms": 90037.609,
-      "max_duration_ms": 112140.176,
+      "count": 10,
+      "p50_duration_ms": 25207.669,
+      "p95_duration_ms": 36241.436,
+      "max_duration_ms": 36708.081,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 3,
-    "fallback_ticker_count": 1,
-    "fallback_by_language": {
-      "en": 1
-    },
-    "fallback_reasons": {
-      "price_validation": 1
-    },
+    "fallback_batches": 1,
+    "fallback_ticker_count": 0,
+    "fallback_by_language": {},
+    "fallback_reasons": {},
     "raw_status": "pass",
     "historical": {
       "status": "stable",
@@ -311,9 +307,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 74,
-    "misses": 20,
-    "writes": 20,
+    "hits": 47,
+    "misses": 36,
+    "writes": 36,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -321,10 +317,12 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "pass",
+    "status": "warn",
     "would_block": false,
     "block_reasons": [],
-    "counts": {},
+    "counts": {
+      "source_disagreement": 10
+    },
     "expected_session": "2026-12-07",
     "previous_report_date": "2026-12-07",
     "config_problem": null
