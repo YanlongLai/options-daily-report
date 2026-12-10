@@ -1,7 +1,7 @@
 {
-  "run_id": "ea5388ae-b0ce-4a6d-8137-0457134e2917",
-  "started_at": "2026-12-10T16:40:26.850612+00:00",
-  "finished_at": "2026-12-10T16:46:12.362726+00:00",
+  "run_id": "38cc9dd1-21e2-4a09-9801-f5eb65c713cc",
+  "started_at": "2026-12-10T17:40:27.006777+00:00",
+  "finished_at": "2026-12-10T17:45:28.907162+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -104,8 +104,8 @@
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.028,
-      "symbol_absent_rate": 0.194,
-      "wrong_ticker_rate": 0.028,
+      "symbol_absent_rate": 0.278,
+      "wrong_ticker_rate": 0.0,
       "cross_similarity_rate": 0.0,
       "anchor_miss_rate": 0.0,
       "validation_reject_rate": 0.0,
@@ -114,7 +114,7 @@
     "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "own_anchor_absent": 1
+        "no_own_reference": 1
       },
       "names_other_ticker": []
     },
@@ -127,8 +127,8 @@
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.028,
-        "symbol_absent_rate": 0.194,
-        "wrong_ticker_rate": 0.028,
+        "symbol_absent_rate": 0.278,
+        "wrong_ticker_rate": 0.0,
         "cross_similarity_rate": 0.0,
         "anchor_miss_rate": 0.0,
         "validation_reject_rate": 0.0,
@@ -137,7 +137,7 @@
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "own_anchor_absent": 1
+          "no_own_reference": 1
         },
         "names_other_ticker": []
       },
@@ -275,10 +275,10 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 13,
-      "p50_duration_ms": 21828.932,
-      "p95_duration_ms": 38378.309,
-      "max_duration_ms": 48104.211,
+      "count": 9,
+      "p50_duration_ms": 29050.524,
+      "p95_duration_ms": 38559.16,
+      "max_duration_ms": 38868.286,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -323,9 +323,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 68,
-    "misses": 30,
-    "writes": 30,
+    "hits": 76,
+    "misses": 6,
+    "writes": 6,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
