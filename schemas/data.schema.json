@@ -169,8 +169,8 @@
         "properties": {
           "symbol":     { "type": "string" },
           "price":      { "type": "number" },
-          "change":     { "type": "number" },
-          "change_pct": { "type": "number" },
+          "change":     { "type": ["number", "null"] },
+          "change_pct": { "type": ["number", "null"] },
           "high":       { "type": "number" },
           "low":        { "type": "number" },
           "volume":     { "type": "integer", "minimum": 0 },
