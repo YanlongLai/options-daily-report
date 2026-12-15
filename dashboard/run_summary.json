@@ -1,7 +1,7 @@
 {
-  "run_id": "9170dc96-0372-4a71-bfc4-ee0bb1975609",
-  "started_at": "2026-12-15T15:40:25.323863+00:00",
-  "finished_at": "2026-12-15T15:45:16.684572+00:00",
+  "run_id": "6fa16998-e8c6-4f79-a917-c23a666e3365",
+  "started_at": "2026-12-15T16:40:24.916362+00:00",
+  "finished_at": "2026-12-15T16:45:31.617682+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -97,47 +97,49 @@
   "ai_commentary_count": 2,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 2,
+    "lazy_score": 4,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.111,
-      "symbol_absent_rate": 0.278,
-      "wrong_ticker_rate": 0.111,
+      "symbol_absent_rate": 0.556,
+      "wrong_ticker_rate": 0.083,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.0,
+      "anchor_miss_rate": 0.111,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
     "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "own_anchor_absent": 4
+        "no_own_reference": 1,
+        "own_anchor_absent": 3
       },
       "names_other_ticker": []
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 2,
+      "lazy_score": 4,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.111,
-        "symbol_absent_rate": 0.278,
-        "wrong_ticker_rate": 0.111,
+        "symbol_absent_rate": 0.556,
+        "wrong_ticker_rate": 0.083,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.0,
+        "anchor_miss_rate": 0.111,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "own_anchor_absent": 4
+          "no_own_reference": 1,
+          "own_anchor_absent": 3
         },
         "names_other_ticker": []
       },
@@ -276,31 +278,30 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 23072.717,
-      "p95_duration_ms": 37966.427,
-      "max_duration_ms": 44118.859,
+      "p50_duration_ms": 21507.602,
+      "p95_duration_ms": 37032.912,
+      "max_duration_ms": 39401.454,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
+    "fallback_batches": 4,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 4,
+        "dropped": 6,
         "labels": {
-          "利多": 1,
-          "建議": 1,
-          "目標價": 1,
-          "適合操作": 1
+          "利多": 2,
+          "推薦": 1,
+          "看好": 3
         },
         "keys": [
-          "summary",
-          "TSLA",
-          "OKLO"
+          "ABNB",
+          "UNH",
+          "SPCX"
         ],
         "emptied": []
       },
@@ -310,7 +311,7 @@
           "rating": 1
         },
         "keys": [
-          "AMZN"
+          "SPCX"
         ],
         "emptied": []
       }
@@ -364,7 +365,7 @@
     "would_block": false,
     "block_reasons": [],
     "counts": {
-      "source_disagreement": 1
+      "source_disagreement": 2
     },
     "expected_session": "2026-12-15",
     "previous_report_date": "2026-12-15",
