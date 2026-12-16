@@ -1,7 +1,7 @@
 {
-  "run_id": "00a9d567-e7b8-4537-8429-99f0accba400",
-  "started_at": "2026-12-16T18:40:25.638704+00:00",
-  "finished_at": "2026-12-16T18:47:00.276044+00:00",
+  "run_id": "f775cb99-a5dc-4207-8d81-46b8a1ceeef7",
+  "started_at": "2026-12-16T19:40:24.936679+00:00",
+  "finished_at": "2026-12-16T19:45:24.131334+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -104,10 +104,10 @@
     "metrics": {
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.167,
-      "symbol_absent_rate": 0.444,
+      "symbol_absent_rate": 0.5,
       "wrong_ticker_rate": 0.167,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.083,
+      "anchor_miss_rate": 0.111,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
@@ -127,10 +127,10 @@
       "metrics": {
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.167,
-        "symbol_absent_rate": 0.444,
+        "symbol_absent_rate": 0.5,
         "wrong_ticker_rate": 0.167,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.083,
+        "anchor_miss_rate": 0.111,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
@@ -275,36 +275,48 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 8,
-      "p50_duration_ms": 35542.094,
-      "p95_duration_ms": 58931.517,
-      "max_duration_ms": 64833.854,
+      "count": 10,
+      "p50_duration_ms": 18838.576,
+      "p95_duration_ms": 39097.833,
+      "max_duration_ms": 46509.667,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 2,
+        "dropped": 6,
         "labels": {
-          "策略建議": 1,
-          "適合操作": 1
+          "利多": 1,
+          "目標價": 1,
+          "看好": 3,
+          "風險存": 1
         },
         "keys": [
-          "summary"
+          "summary",
+          "BABA",
+          "ABNB",
+          "QCOM",
+          "IREN"
         ],
         "emptied": []
       },
       "en": {
-        "dropped": 0,
-        "labels": {},
-        "keys": [],
-        "emptied": []
+        "dropped": 1,
+        "labels": {
+          "rating": 1
+        },
+        "keys": [
+          "TSM"
+        ],
+        "emptied": [
+          "TSM"
+        ]
       }
     },
     "raw_status": "pass",
@@ -342,9 +354,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 46,
-    "misses": 26,
-    "writes": 26,
+    "hits": 63,
+    "misses": 20,
+    "writes": 20,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -352,10 +364,16 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "pass",
-    "would_block": false,
-    "block_reasons": [],
-    "counts": {},
+    "status": "warn",
+    "would_block": true,
+    "block_reasons": [
+      "non_finite",
+      "stale_as_of"
+    ],
+    "counts": {
+      "non_finite": 37,
+      "stale_as_of": 1
+    },
     "expected_session": "2026-12-16",
     "previous_report_date": "2026-12-16",
     "config_problem": null
