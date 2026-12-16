@@ -1,7 +1,7 @@
 {
-  "run_id": "b6604526-dc00-43ae-a839-e7e0ade79c5a",
-  "started_at": "2026-12-15T20:40:27.146881+00:00",
-  "finished_at": "2026-12-15T20:45:42.103744+00:00",
+  "run_id": "e8d01f17-4cc8-48b0-9b5e-499a04d17ca7",
+  "started_at": "2026-12-16T14:40:35.623047+00:00",
+  "finished_at": "2026-12-16T14:45:26.672483+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -97,15 +97,15 @@
   "ai_commentary_count": 2,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 7,
+    "lazy_score": 1,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.306,
-      "symbol_absent_rate": 0.833,
-      "wrong_ticker_rate": 0.278,
+      "self_ref_miss_rate": 0.028,
+      "symbol_absent_rate": 0.028,
+      "wrong_ticker_rate": 0.028,
       "cross_similarity_rate": 0.0,
       "anchor_miss_rate": 0.028,
       "validation_reject_rate": 0.0,
@@ -114,22 +114,21 @@
     "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "no_own_reference": 1,
-        "own_anchor_absent": 10
+        "own_anchor_absent": 1
       },
       "names_other_ticker": []
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 7,
+      "lazy_score": 1,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.306,
-        "symbol_absent_rate": 0.833,
-        "wrong_ticker_rate": 0.278,
+        "self_ref_miss_rate": 0.028,
+        "symbol_absent_rate": 0.028,
+        "wrong_ticker_rate": 0.028,
         "cross_similarity_rate": 0.0,
         "anchor_miss_rate": 0.028,
         "validation_reject_rate": 0.0,
@@ -138,8 +137,7 @@
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "no_own_reference": 1,
-          "own_anchor_absent": 10
+          "own_anchor_absent": 1
         },
         "names_other_ticker": []
       },
@@ -278,44 +276,35 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 23143.634,
-      "p95_duration_ms": 41132.719,
-      "max_duration_ms": 46281.82,
+      "p50_duration_ms": 22893.779,
+      "p95_duration_ms": 37111.577,
+      "max_duration_ms": 40059.884,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 3,
+    "fallback_batches": 1,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 9,
+        "dropped": 2,
         "labels": {
-          "利多": 2,
-          "建議": 1,
-          "推薦": 1,
-          "目標價": 2,
-          "看好": 1,
-          "適合操作": 2
+          "目標價": 1,
+          "看好": 1
         },
         "keys": [
-          "summary",
-          "TLT",
-          "VOO",
-          "SPYV",
           "ABNB",
-          "OKLO",
-          "NET"
+          "IREN"
         ],
         "emptied": []
       },
       "en": {
-        "dropped": 4,
+        "dropped": 2,
         "labels": {
-          "rating": 4
+          "rating": 2
         },
         "keys": [
           "summary",
@@ -369,10 +358,14 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "pass",
-    "would_block": false,
-    "block_reasons": [],
-    "counts": {},
+    "status": "warn",
+    "would_block": true,
+    "block_reasons": [
+      "source_disagreement"
+    ],
+    "counts": {
+      "source_disagreement": 15
+    },
     "expected_session": "2026-12-15",
     "previous_report_date": "2026-12-15",
     "config_problem": null
