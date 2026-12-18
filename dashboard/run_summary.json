@@ -1,7 +1,7 @@
 {
-  "run_id": "fb90bf7d-eeab-47fa-90b0-684f2be1defa",
-  "started_at": "2026-12-18T17:40:26.825337+00:00",
-  "finished_at": "2026-12-18T17:45:48.296074+00:00",
+  "run_id": "0dc2534d-43ab-4c0f-9f3a-21190457d96b",
+  "started_at": "2026-12-18T18:40:28.319083+00:00",
+  "finished_at": "2026-12-18T18:45:26.494011+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -105,7 +105,7 @@
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.056,
       "symbol_absent_rate": 0.278,
-      "wrong_ticker_rate": 0.056,
+      "wrong_ticker_rate": 0.028,
       "cross_similarity_rate": 0.0,
       "anchor_miss_rate": 0.0,
       "validation_reject_rate": 0.0,
@@ -114,7 +114,8 @@
     "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "own_anchor_absent": 2
+        "no_own_reference": 1,
+        "own_anchor_absent": 1
       },
       "names_other_ticker": []
     },
@@ -128,7 +129,7 @@
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 0.056,
         "symbol_absent_rate": 0.278,
-        "wrong_ticker_rate": 0.056,
+        "wrong_ticker_rate": 0.028,
         "cross_similarity_rate": 0.0,
         "anchor_miss_rate": 0.0,
         "validation_reject_rate": 0.0,
@@ -137,7 +138,8 @@
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "own_anchor_absent": 2
+          "no_own_reference": 1,
+          "own_anchor_absent": 1
         },
         "names_other_ticker": []
       },
@@ -275,39 +277,43 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 9,
-      "p50_duration_ms": 26953.025,
-      "p95_duration_ms": 43071.937,
-      "max_duration_ms": 47497.133,
+      "count": 10,
+      "p50_duration_ms": 20715.824,
+      "p95_duration_ms": 40274.614,
+      "max_duration_ms": 48711.356,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 3,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 4,
+        "dropped": 5,
         "labels": {
-          "建議": 1,
-          "推薦": 2,
+          "目標價": 4,
           "看好": 1
         },
         "keys": [
-          "SPYV",
-          "UNH",
-          "SPCX",
-          "OKLO"
+          "summary",
+          "BABA",
+          "NFLX",
+          "AMD",
+          "ABNB"
         ],
         "emptied": []
       },
       "en": {
-        "dropped": 0,
-        "labels": {},
-        "keys": [],
+        "dropped": 1,
+        "labels": {
+          "rating": 1
+        },
+        "keys": [
+          "summary"
+        ],
         "emptied": []
       }
     },
@@ -346,9 +352,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 46,
-    "misses": 36,
-    "writes": 36,
+    "hits": 57,
+    "misses": 26,
+    "writes": 26,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
