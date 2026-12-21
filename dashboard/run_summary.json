@@ -1,7 +1,7 @@
 {
-  "run_id": "95a5b0b4-b957-4d8d-8c1e-cae7e09f111f",
-  "started_at": "2026-12-21T17:40:25.346494+00:00",
-  "finished_at": "2026-12-21T17:45:20.506626+00:00",
+  "run_id": "6c33dd0e-258e-42bc-b5d9-d905e1beae80",
+  "started_at": "2026-12-21T18:40:26.594578+00:00",
+  "finished_at": "2026-12-21T18:47:00.320982+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -271,19 +271,23 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 8,
-      "p50_duration_ms": 19391.619,
-      "p95_duration_ms": 25743.451,
-      "max_duration_ms": 27604.935,
+      "count": 11,
+      "p50_duration_ms": 24102.747,
+      "p95_duration_ms": 49953.406,
+      "max_duration_ms": 63594.652,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
-    "fallback_ticker_count": 0,
-    "fallback_by_language": {},
-    "fallback_reasons": {},
+    "fallback_batches": 2,
+    "fallback_ticker_count": 1,
+    "fallback_by_language": {
+      "en": 1
+    },
+    "fallback_reasons": {
+      "price_validation": 1
+    },
     "advice_guard": {
       "zh": {
         "dropped": 1,
@@ -296,9 +300,13 @@
         "emptied": []
       },
       "en": {
-        "dropped": 0,
-        "labels": {},
-        "keys": [],
+        "dropped": 1,
+        "labels": {
+          "target_price": 1
+        },
+        "keys": [
+          "ISRG"
+        ],
         "emptied": []
       }
     },
@@ -337,9 +345,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 75,
+    "misses": 10,
+    "writes": 10,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -347,12 +355,10 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "warn",
+    "status": "pass",
     "would_block": false,
     "block_reasons": [],
-    "counts": {
-      "source_disagreement": 1
-    },
+    "counts": {},
     "expected_session": "2026-12-21",
     "previous_report_date": "2026-12-21",
     "config_problem": null
