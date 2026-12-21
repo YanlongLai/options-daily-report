@@ -1,7 +1,7 @@
 {
-  "run_id": "68a7f664-0c9b-4ffb-b755-f38622c3e862",
-  "started_at": "2026-12-21T14:40:25.557518+00:00",
-  "finished_at": "2026-12-21T14:44:28.769542+00:00",
+  "run_id": "c79d3ad2-b370-4f0c-a933-fdfb03f9cc87",
+  "started_at": "2026-12-21T15:40:25.577353+00:00",
+  "finished_at": "2026-12-21T15:44:57.982622+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,26 +272,27 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 15227.53,
-      "p95_duration_ms": 23989.041,
-      "max_duration_ms": 27435.254,
+      "p50_duration_ms": 19916.999,
+      "p95_duration_ms": 26592.745,
+      "max_duration_ms": 27449.567,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
+    "fallback_batches": 0,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 1,
+        "dropped": 2,
         "labels": {
-          "目標價": 1
+          "看好": 2
         },
         "keys": [
-          "SNDK"
+          "GOOG",
+          "AAPL"
         ],
         "emptied": []
       },
@@ -347,13 +348,11 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "warn",
+    "status": "pass",
     "would_block": false,
     "block_reasons": [],
-    "counts": {
-      "source_disagreement": 10
-    },
-    "expected_session": "2026-12-18",
+    "counts": {},
+    "expected_session": "2026-12-21",
     "previous_report_date": "2026-12-21",
     "config_problem": null
   },
