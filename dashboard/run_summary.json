@@ -1,7 +1,7 @@
 {
-  "run_id": "8544470e-2341-4eac-85aa-45b5a258916e",
-  "started_at": "2026-12-21T07:42:31.006501+00:00",
-  "finished_at": "2026-12-21T07:47:44.285956+00:00",
+  "run_id": "68a7f664-0c9b-4ffb-b755-f38622c3e862",
+  "started_at": "2026-12-21T14:40:25.557518+00:00",
+  "finished_at": "2026-12-21T14:44:28.769542+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,15 +272,15 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 19141.755,
-      "p95_duration_ms": 32890.351,
-      "max_duration_ms": 33168.945,
+      "p50_duration_ms": 15227.53,
+      "p95_duration_ms": 23989.041,
+      "max_duration_ms": 27435.254,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
@@ -347,12 +347,14 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "pass",
+    "status": "warn",
     "would_block": false,
     "block_reasons": [],
-    "counts": {},
+    "counts": {
+      "source_disagreement": 10
+    },
     "expected_session": "2026-12-18",
-    "previous_report_date": "2026-12-18",
+    "previous_report_date": "2026-12-21",
     "config_problem": null
   },
   "data_repo_committed": true
