@@ -1,7 +1,7 @@
 {
-  "run_id": "c79d3ad2-b370-4f0c-a933-fdfb03f9cc87",
-  "started_at": "2026-12-21T15:40:25.577353+00:00",
-  "finished_at": "2026-12-21T15:44:57.982622+00:00",
+  "run_id": "be4c829a-d9da-4ad9-8493-065e661a1dac",
+  "started_at": "2026-12-21T16:40:26.166599+00:00",
+  "finished_at": "2026-12-21T16:45:01.386405+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,15 +272,15 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 19916.999,
-      "p95_duration_ms": 26592.745,
-      "max_duration_ms": 27449.567,
+      "p50_duration_ms": 16410.888,
+      "p95_duration_ms": 23428.572,
+      "max_duration_ms": 23923.381,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 0,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
@@ -288,11 +288,11 @@
       "zh": {
         "dropped": 2,
         "labels": {
-          "看好": 2
+          "利多": 2
         },
         "keys": [
-          "GOOG",
-          "AAPL"
+          "summary",
+          "SKHY"
         ],
         "emptied": []
       },
