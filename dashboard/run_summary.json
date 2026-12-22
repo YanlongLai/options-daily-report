@@ -1,7 +1,7 @@
 {
-  "run_id": "3d458f61-e2e3-42c5-abaf-0f58abd2794a",
-  "started_at": "2026-12-22T14:40:24.309772+00:00",
-  "finished_at": "2026-12-22T14:45:43.532807+00:00",
+  "run_id": "bc2dbe88-6109-44cf-bfb4-c53428cc7b1c",
+  "started_at": "2026-12-22T15:40:24.249215+00:00",
+  "finished_at": "2026-12-22T15:47:24.400101+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,31 +272,26 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 19720.131,
-      "p95_duration_ms": 22116.16,
-      "max_duration_ms": 22190.243,
+      "p50_duration_ms": 47555.753,
+      "p95_duration_ms": 62336.553,
+      "max_duration_ms": 63796.168,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
+    "fallback_batches": 1,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 5,
+        "dropped": 1,
         "labels": {
-          "上看": 1,
-          "利多": 2,
-          "目標價": 1,
-          "看好": 1
+          "利多": 1
         },
         "keys": [
-          "INTC",
-          "MU",
-          "IREN"
+          "AMD"
         ],
         "emptied": []
       },
@@ -352,16 +347,12 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "warn",
-    "would_block": true,
-    "block_reasons": [
-      "source_disagreement"
-    ],
-    "counts": {
-      "source_disagreement": 17
-    },
-    "expected_session": "2026-12-21",
-    "previous_report_date": "2026-12-21",
+    "status": "pass",
+    "would_block": false,
+    "block_reasons": [],
+    "counts": {},
+    "expected_session": "2026-12-22",
+    "previous_report_date": "2026-12-22",
     "config_problem": null
   },
   "data_repo_committed": true
