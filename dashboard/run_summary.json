@@ -1,7 +1,7 @@
 {
-  "run_id": "7dbbd0d8-585a-4af3-803e-8f249ece2139",
-  "started_at": "2026-12-22T19:40:24.656460+00:00",
-  "finished_at": "2026-12-22T19:47:37.898057+00:00",
+  "run_id": "a9c6ecd4-4d54-4e03-b778-60bb878cbced",
+  "started_at": "2026-12-22T20:40:24.247024+00:00",
+  "finished_at": "2026-12-22T20:48:29.849792+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -271,24 +271,31 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 8,
-      "p50_duration_ms": 37703.007,
-      "p95_duration_ms": 60326.533,
-      "max_duration_ms": 60555.843,
+      "count": 9,
+      "p50_duration_ms": 45210.794,
+      "p95_duration_ms": 71079.77,
+      "max_duration_ms": 82635.151,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
+    "fallback_batches": 3,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 0,
-        "labels": {},
-        "keys": [],
+        "dropped": 3,
+        "labels": {
+          "利多": 1,
+          "目標價": 2
+        },
+        "keys": [
+          "summary",
+          "AMD",
+          "AVGO"
+        ],
         "emptied": []
       },
       "en": {
@@ -333,9 +340,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 52,
+    "misses": 30,
+    "writes": 30,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
