@@ -1,7 +1,7 @@
 {
-  "run_id": "bc2dbe88-6109-44cf-bfb4-c53428cc7b1c",
-  "started_at": "2026-12-22T15:40:24.249215+00:00",
-  "finished_at": "2026-12-22T15:47:24.400101+00:00",
+  "run_id": "12724418-1f91-4e25-a9e5-930f0f8eec83",
+  "started_at": "2026-12-22T16:40:25.214995+00:00",
+  "finished_at": "2026-12-22T16:45:49.686846+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,9 +272,9 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 47555.753,
-      "p95_duration_ms": 62336.553,
-      "max_duration_ms": 63796.168,
+      "p50_duration_ms": 24271.325,
+      "p95_duration_ms": 40425.217,
+      "max_duration_ms": 43386.86,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -286,13 +286,9 @@
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 1,
-        "labels": {
-          "利多": 1
-        },
-        "keys": [
-          "AMD"
-        ],
+        "dropped": 0,
+        "labels": {},
+        "keys": [],
         "emptied": []
       },
       "en": {
@@ -337,9 +333,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 52,
+    "misses": 20,
+    "writes": 20,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
