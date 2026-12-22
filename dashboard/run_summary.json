@@ -1,7 +1,7 @@
 {
-  "run_id": "af3c3f4c-102c-4ecb-b658-c7ed2fdb98bf",
-  "started_at": "2026-12-22T17:40:24.460031+00:00",
-  "finished_at": "2026-12-22T17:45:52.433843+00:00",
+  "run_id": "86c6044d-c9fc-4a5b-9373-f0b345a993fc",
+  "started_at": "2026-12-22T18:40:25.249972+00:00",
+  "finished_at": "2026-12-22T18:46:07.762381+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,26 +272,27 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 21537.293,
-      "p95_duration_ms": 34334.268,
-      "max_duration_ms": 35474.646,
+      "p50_duration_ms": 21175.636,
+      "p95_duration_ms": 40133.216,
+      "max_duration_ms": 44997.418,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 1,
+    "fallback_batches": 0,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 1,
+        "dropped": 2,
         "labels": {
-          "利多": 1
+          "利多": 2
         },
         "keys": [
-          "SNDK"
+          "AMD",
+          "INTC"
         ],
         "emptied": []
       },
@@ -337,9 +338,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 56,
+    "misses": 16,
+    "writes": 16,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -347,10 +348,12 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "pass",
+    "status": "warn",
     "would_block": false,
     "block_reasons": [],
-    "counts": {},
+    "counts": {
+      "source_disagreement": 1
+    },
     "expected_session": "2026-12-22",
     "previous_report_date": "2026-12-22",
     "config_problem": null
