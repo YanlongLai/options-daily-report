@@ -1,7 +1,7 @@
 {
-  "run_id": "7cc44483-b7a6-4acf-9ae8-6ac49e650782",
-  "started_at": "2026-12-23T20:40:23.802908+00:00",
-  "finished_at": "2026-12-23T20:46:29.257845+00:00",
+  "run_id": "4cd1c018-f0a0-4e1b-8aeb-d178a9ee6730",
+  "started_at": "2026-12-23T21:20:32.456078+00:00",
+  "finished_at": "2026-12-23T21:25:26.519647+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,9 +272,9 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 39908.544,
-      "p95_duration_ms": 47181.289,
-      "max_duration_ms": 47909.684,
+      "p50_duration_ms": 27708.486,
+      "p95_duration_ms": 33877.302,
+      "max_duration_ms": 34189.241,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -286,11 +286,13 @@
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 1,
+        "dropped": 2,
         "labels": {
+          "利多": 1,
           "看好": 1
         },
         "keys": [
+          "BABA",
           "UNH"
         ],
         "emptied": []
@@ -327,7 +329,7 @@
     }
   },
   "sources_status": {
-    "tradier": "partial",
+    "tradier": "ok",
     "gemini": "ok",
     "finmind": "not_used",
     "yfinance": "ok"
@@ -337,9 +339,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 72,
+    "misses": 0,
+    "writes": 0,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -351,7 +353,7 @@
     "would_block": false,
     "block_reasons": [],
     "counts": {},
-    "expected_session": "2026-12-22",
+    "expected_session": "2026-12-23",
     "previous_report_date": "2026-12-23",
     "config_problem": null
   },
