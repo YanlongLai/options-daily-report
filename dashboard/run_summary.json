@@ -1,7 +1,7 @@
 {
-  "run_id": "2c11873c-9807-4f32-92b9-ce032b5c8a58",
-  "started_at": "2026-12-23T19:40:40.277281+00:00",
-  "finished_at": "2026-12-23T19:46:01.133510+00:00",
+  "run_id": "7cc44483-b7a6-4acf-9ae8-6ac49e650782",
+  "started_at": "2026-12-23T20:40:23.802908+00:00",
+  "finished_at": "2026-12-23T20:46:29.257845+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,28 +272,26 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 26553.761,
-      "p95_duration_ms": 39782.572,
-      "max_duration_ms": 40822.903,
+      "p50_duration_ms": 39908.544,
+      "p95_duration_ms": 47181.289,
+      "max_duration_ms": 47909.684,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 0,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 2,
+        "dropped": 1,
         "labels": {
-          "將上漲": 1,
           "看好": 1
         },
         "keys": [
-          "summary",
-          "SKHY"
+          "UNH"
         ],
         "emptied": []
       },
@@ -329,7 +327,7 @@
     }
   },
   "sources_status": {
-    "tradier": "ok",
+    "tradier": "partial",
     "gemini": "ok",
     "finmind": "not_used",
     "yfinance": "ok"
@@ -349,15 +347,11 @@
   "report_sanity": {
     "contract": "report-sanity-v1",
     "mode": "shadow",
-    "status": "warn",
-    "would_block": true,
-    "block_reasons": [
-      "stale_as_of"
-    ],
-    "counts": {
-      "stale_as_of": 1
-    },
-    "expected_session": "2026-12-23",
+    "status": "pass",
+    "would_block": false,
+    "block_reasons": [],
+    "counts": {},
+    "expected_session": "2026-12-22",
     "previous_report_date": "2026-12-23",
     "config_problem": null
   },
