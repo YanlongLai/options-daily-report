@@ -1,7 +1,7 @@
 {
-  "run_id": "e4165f95-6847-41bb-aed0-0dbff23b5a17",
-  "started_at": "2026-12-23T14:40:26.139427+00:00",
-  "finished_at": "2026-12-23T14:46:01.127107+00:00",
+  "run_id": "55a15141-a77e-4003-afb9-5a3046b2c914",
+  "started_at": "2026-12-23T15:40:25.999095+00:00",
+  "finished_at": "2026-12-23T15:45:30.094884+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,28 +272,27 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 32398.048,
-      "p95_duration_ms": 36953.471,
-      "max_duration_ms": 37032.416,
+      "p50_duration_ms": 20804.399,
+      "p95_duration_ms": 34650.771,
+      "max_duration_ms": 38364.571,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
+    "fallback_batches": 0,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 4,
+        "dropped": 2,
         "labels": {
-          "目標價": 2,
-          "看好": 2
+          "目標價": 2
         },
         "keys": [
-          "AAPL",
-          "UNH"
+          "UNH",
+          "MRVL"
         ],
         "emptied": []
       },
@@ -350,13 +349,16 @@
     "contract": "report-sanity-v1",
     "mode": "shadow",
     "status": "warn",
-    "would_block": false,
-    "block_reasons": [],
+    "would_block": true,
+    "block_reasons": [
+      "stale_as_of"
+    ],
     "counts": {
-      "source_disagreement": 2
+      "stale_as_of": 1,
+      "source_disagreement": 6
     },
-    "expected_session": "2026-12-22",
-    "previous_report_date": "2026-12-22",
+    "expected_session": "2026-12-23",
+    "previous_report_date": "2026-12-23",
     "config_problem": null
   },
   "data_repo_committed": true
