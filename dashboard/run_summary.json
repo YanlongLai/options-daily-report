@@ -1,7 +1,7 @@
 {
-  "run_id": "b3b97f0f-5e4a-4785-b2ec-f1ad270d29ed",
-  "started_at": "2026-12-23T18:40:25.116139+00:00",
-  "finished_at": "2026-12-23T18:45:24.729191+00:00",
+  "run_id": "2c11873c-9807-4f32-92b9-ce032b5c8a58",
+  "started_at": "2026-12-23T19:40:40.277281+00:00",
+  "finished_at": "2026-12-23T19:46:01.133510+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -260,7 +260,7 @@
         "sample_count": 90,
         "min_samples": 3,
         "median_lazy_score": 2.0,
-        "p95_lazy_score": 12.0,
+        "p95_lazy_score": 11.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 36,
@@ -272,23 +272,29 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 30661.789,
-      "p95_duration_ms": 35896.567,
-      "max_duration_ms": 36697.657,
+      "p50_duration_ms": 26553.761,
+      "p95_duration_ms": 39782.572,
+      "max_duration_ms": 40822.903,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
+    "fallback_batches": 0,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 0,
-        "labels": {},
-        "keys": [],
+        "dropped": 2,
+        "labels": {
+          "將上漲": 1,
+          "看好": 1
+        },
+        "keys": [
+          "summary",
+          "SKHY"
+        ],
         "emptied": []
       },
       "en": {
@@ -304,7 +310,7 @@
       "sample_count": 90,
       "min_samples": 3,
       "median_lazy_score": 2.0,
-      "p95_lazy_score": 12.0,
+      "p95_lazy_score": 11.0,
       "median_coverage": 1.0,
       "previous_repeat_rate": 0.0,
       "compared_tickers": 36,
@@ -314,7 +320,7 @@
         "sample_count": 90,
         "min_samples": 3,
         "median_lazy_score": 2.0,
-        "p95_lazy_score": 12.0,
+        "p95_lazy_score": 11.0,
         "median_coverage": 1.0,
         "previous_repeat_rate": 0.0,
         "compared_tickers": 36,
