@@ -1,7 +1,7 @@
 {
-  "run_id": "55a15141-a77e-4003-afb9-5a3046b2c914",
-  "started_at": "2026-12-23T15:40:25.999095+00:00",
-  "finished_at": "2026-12-23T15:45:30.094884+00:00",
+  "run_id": "76aee7b5-1a71-4342-88d4-27a4daa5d4e8",
+  "started_at": "2026-12-23T16:40:25.860923+00:00",
+  "finished_at": "2026-12-23T16:45:38.896632+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,27 +272,28 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 20804.399,
-      "p95_duration_ms": 34650.771,
-      "max_duration_ms": 38364.571,
+      "p50_duration_ms": 29796.686,
+      "p95_duration_ms": 48544.859,
+      "max_duration_ms": 52650.58,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 0,
+    "fallback_batches": 2,
     "fallback_ticker_count": 0,
     "fallback_by_language": {},
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 2,
+        "dropped": 3,
         "labels": {
-          "目標價": 2
+          "目標價": 2,
+          "看好": 1
         },
         "keys": [
-          "UNH",
-          "MRVL"
+          "NVDA",
+          "UNH"
         ],
         "emptied": []
       },
@@ -338,9 +339,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
-    "misses": 36,
-    "writes": 36,
+    "hits": 39,
+    "misses": 33,
+    "writes": 33,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -351,11 +352,12 @@
     "status": "warn",
     "would_block": true,
     "block_reasons": [
+      "non_finite",
       "stale_as_of"
     ],
     "counts": {
-      "stale_as_of": 1,
-      "source_disagreement": 6
+      "non_finite": 37,
+      "stale_as_of": 1
     },
     "expected_session": "2026-12-23",
     "previous_report_date": "2026-12-23",
