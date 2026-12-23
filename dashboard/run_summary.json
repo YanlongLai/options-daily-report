@@ -1,7 +1,7 @@
 {
-  "run_id": "76aee7b5-1a71-4342-88d4-27a4daa5d4e8",
-  "started_at": "2026-12-23T16:40:25.860923+00:00",
-  "finished_at": "2026-12-23T16:45:38.896632+00:00",
+  "run_id": "b3b97f0f-5e4a-4785-b2ec-f1ad270d29ed",
+  "started_at": "2026-12-23T18:40:25.116139+00:00",
+  "finished_at": "2026-12-23T18:45:24.729191+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -272,9 +272,9 @@
     "batch_workers": 2,
     "ai_calls": {
       "count": 8,
-      "p50_duration_ms": 29796.686,
-      "p95_duration_ms": 48544.859,
-      "max_duration_ms": 52650.58,
+      "p50_duration_ms": 30661.789,
+      "p95_duration_ms": 35896.567,
+      "max_duration_ms": 36697.657,
       "timeouts": 0
     },
     "budget_exhausted": false,
@@ -286,15 +286,9 @@
     "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 3,
-        "labels": {
-          "目標價": 2,
-          "看好": 1
-        },
-        "keys": [
-          "NVDA",
-          "UNH"
-        ],
+        "dropped": 0,
+        "labels": {},
+        "keys": [],
         "emptied": []
       },
       "en": {
@@ -339,9 +333,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 39,
-    "misses": 33,
-    "writes": 33,
+    "hits": 36,
+    "misses": 36,
+    "writes": 36,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -352,11 +346,9 @@
     "status": "warn",
     "would_block": true,
     "block_reasons": [
-      "non_finite",
       "stale_as_of"
     ],
     "counts": {
-      "non_finite": 37,
       "stale_as_of": 1
     },
     "expected_session": "2026-12-23",
