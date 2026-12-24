@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"options","symbol":"SHEL","as_of":"2026-12-23","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":999},"bars":[
+{"schema_version":"price-history-v1","market":"options","symbol":"SHEL","as_of":"2026-12-23","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":998},"bars":[
 ["2023-12-19",65.37,65.59,65.15,65.5,4870480,64.9,65.54,62.03],
 ["2023-12-20",66.02,66.36,65.06,65.06,7623867,64.82,65.56,62.05],
 ["2023-12-21",65.57,65.96,65.31,65.65,8997217,64.83,65.57,62.07],
@@ -754,5 +754,5 @@
 ["2026-12-18",93.49,94.08,93.23,93.62,5055763,95.18,98.93,91.37],
 ["2026-12-21",94.96,95.57,94.44,95.28,4184286,95.26,98.92,91.43],
 ["2026-12-22",97.24,98.02,96.86,97.51,5009013,95.49,98.94,91.49],
-["2026-12-23",97.02,97.71,96.92,97.47,3420590,95.69,98.98,91.55]
-],"content_hash":"7bc96b2f9fc19cef17e3fee0d70b3cf1429f7e933fb7c602b3b0b6510cf452d2"}
+["2026-12-23",97.02,97.71,96.92,97.47,3421181,95.69,98.98,91.55]
+],"content_hash":"faa3690443edbdeefc5b9d6451aa86c21589ca5c0b829ba92b08caf12b42aaac"}
