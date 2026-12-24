@@ -1,7 +1,7 @@
 {
-  "run_id": "5d1fbf79-2413-400a-9b8d-4a01aea069f5",
-  "started_at": "2026-12-24T19:40:27.221620+00:00",
-  "finished_at": "2026-12-24T19:45:27.618317+00:00",
+  "run_id": "da70c78a-8608-4b35-a3a2-434034d7e9d3",
+  "started_at": "2026-12-24T20:40:25.637632+00:00",
+  "finished_at": "2026-12-24T20:45:19.468949+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -271,34 +271,27 @@
     "batch_count": 4,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 11,
-      "p50_duration_ms": 18007.441,
-      "p95_duration_ms": 34867.745,
-      "max_duration_ms": 42181.915,
+      "count": 8,
+      "p50_duration_ms": 20706.246,
+      "p95_duration_ms": 40739.78,
+      "max_duration_ms": 46378.13,
       "timeouts": 0
     },
     "budget_exhausted": false,
     "budget_skipped_count": 0,
     "budget_skipped_ticker_count": 0,
-    "fallback_batches": 2,
-    "fallback_ticker_count": 2,
-    "fallback_by_language": {
-      "en": 2
-    },
-    "fallback_reasons": {
-      "price_validation": 2
-    },
+    "fallback_batches": 3,
+    "fallback_ticker_count": 0,
+    "fallback_by_language": {},
+    "fallback_reasons": {},
     "advice_guard": {
       "zh": {
-        "dropped": 3,
+        "dropped": 1,
         "labels": {
-          "支撐位": 1,
-          "目標價": 1,
-          "看好": 1
+          "利多": 1
         },
         "keys": [
-          "AAPL",
-          "UNH"
+          "ORCL"
         ],
         "emptied": []
       },
@@ -346,9 +339,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 86,
-    "misses": 0,
-    "writes": 0,
+    "hits": 36,
+    "misses": 36,
+    "writes": 36,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
