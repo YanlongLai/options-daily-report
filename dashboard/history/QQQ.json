@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"options","symbol":"QQQ","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":999},"bars":[
+{"schema_version":"price-history-v1","market":"options","symbol":"QQQ","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":998},"bars":[
 ["2023-12-20",405.73,407.84,400.32,400.5,54042443,392.21,373.05,353.6],
 ["2023-12-21",404.45,405.52,401.88,405.16,45568914,393.09,373.92,354.15],
 ["2023-12-22",406.38,407.34,403.87,405.76,34314003,394.02,374.76,354.73],
@@ -755,4 +755,4 @@
 ["2026-12-22",670.2,670.27,663.36,669.19,38047274,651.71,686.25,685.88],
 ["2026-12-23",668.0,677.74,666.39,677.26,30678516,653.72,685.26,686.25],
 ["2026-12-24",679.05,683.49,678.54,680.84,18437086,656.12,684.3,686.63]
-],"content_hash":"c73933181875e83a50ba54c8844ca040e33f315107c16cda81beddab1212854d"}
+],"content_hash":"1b07ad52b8321345ffdd46388b2d4825af0a8cf9fb52f787e5427f3ea4946546"}

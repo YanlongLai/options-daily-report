@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"options","symbol":"ISRG","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":998},"bars":[
+{"schema_version":"price-history-v1","market":"options","symbol":"ISRG","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":997},"bars":[
 ["2023-12-19",328.42,336.58,328.0,335.72,2276743,317.09,293.41,297.24],
 ["2023-12-20",334.05,334.05,325.26,325.43,1845639,317.77,293.99,297.71],
 ["2023-12-21",328.97,333.98,327.53,333.45,1969692,318.65,294.69,298.22],
@@ -755,4 +755,4 @@
 ["2026-12-22",433.5,435.97,428.46,431.72,1917733,418.02,426.94,419.51],
 ["2026-12-23",434.12,436.84,431.0,436.0,2128328,418.09,427.33,419.26],
 ["2026-12-24",437.45,440.01,436.07,438.28,735463,418.65,427.86,418.98]
-],"content_hash":"ddae6aa8cd9938ba1e206be1cbe9f9c6c9b6f700ec633fe27f36c30d34426b86"}
+],"content_hash":"cd21911d159deff414f3445e3043ace3adcf3537ccd287ea10c6a88ab3c6045b"}

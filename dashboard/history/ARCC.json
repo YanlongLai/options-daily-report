@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"options","symbol":"ARCC","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":999},"bars":[
+{"schema_version":"price-history-v1","market":"options","symbol":"ARCC","as_of":"2026-12-24","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":998},"bars":[
 ["2023-12-20",17.36,17.43,17.23,17.23,3359415,17.49,17.16,16.73],
 ["2023-12-21",17.3,17.31,17.19,17.29,3168404,17.48,17.16,16.73],
 ["2023-12-22",17.31,17.46,17.31,17.42,2869358,17.48,17.16,16.74],
@@ -755,4 +755,4 @@
 ["2026-12-22",18.1,18.23,18.07,18.1,5227747,18.18,18.32,17.95],
 ["2026-12-23",18.1,18.15,17.93,18.03,5861520,18.16,18.3,17.95],
 ["2026-12-24",18.07,18.3,18.05,18.29,3096767,18.15,18.3,17.96]
-],"content_hash":"80b230f455b606e7f563a44720b257b89fd9a3cda7da7a013d97dfc6a866e5f6"}
+],"content_hash":"40eb6e82992d5cc25308546e515fa03db44bbd413afdeff5c0068c8df70b14d7"}
