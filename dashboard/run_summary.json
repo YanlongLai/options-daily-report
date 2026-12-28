@@ -1,7 +1,7 @@
 {
-  "run_id": "0b7a221f-2c43-4654-bfff-1566700fdec2",
-  "started_at": "2026-12-28T15:40:24.001348+00:00",
-  "finished_at": "2026-12-28T15:45:49.625667+00:00",
+  "run_id": "97162502-62bf-4e4c-849f-13721a48e44a",
+  "started_at": "2026-12-28T16:42:38.277866+00:00",
+  "finished_at": "2026-12-28T16:52:05.561689+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -292,7 +292,7 @@
   },
   "sources_status": {
     "iv_history": "ok",
-    "translation": "ok",
+    "translation": "degraded",
     "tradier": "ok",
     "gemini": "ok",
     "finmind": "not_used",
@@ -303,7 +303,7 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 36,
+    "hits": 42,
     "misses": 36,
     "writes": 36,
     "skipped_writes": 0,
@@ -326,15 +326,15 @@
     "contract": "run-timing-v1",
     "kind": "options",
     "tickers": 36,
-    "seconds": 358.9,
+    "seconds": 598.2,
     "steps": {
-      "fetch": 49.3,
-      "news_translation": 3.9,
-      "report_and_ai": 175.3,
-      "english_report": 98.7,
-      "dashboard": 31.8
+      "fetch": 84.7,
+      "news_translation": 9.7,
+      "report_and_ai": 258.2,
+      "english_report": 214.0,
+      "dashboard": 31.5
     },
     "suggested_limit_minutes": null,
-    "samples": 1
+    "samples": 2
   }
 }
