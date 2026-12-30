@@ -1,8 +1,8 @@
 {
   "contract_version": "prod-ai-batch-v1",
   "market": "options",
-  "report_date": "2026-12-29",
-  "generated_at_utc": "2026-12-29T21:23:15Z",
+  "report_date": "2026-12-30",
+  "generated_at_utc": "2026-12-30T14:43:50Z",
   "tickers": [
     "GOOG",
     "BABA",
@@ -53,7 +53,7 @@
   "complete": true,
   "requests": [
     {
-      "batch_id": "options-2026-12-29-b001",
+      "batch_id": "options-2026-12-30-b001",
       "batch_index": 1,
       "batch_size": 10,
       "language": "zh",
@@ -82,10 +82,10 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "bdb235100c0e39ab6409a7f4dd83960bc35d9ce924dee64a76ea84f6220558f9"
+      "prompt_sha256": "84a6d5772fd360998ea0d41684f06354238e4706896b091c292b42c2353e0569"
     },
     {
-      "batch_id": "options-2026-12-29-b001",
+      "batch_id": "options-2026-12-30-b001",
       "batch_index": 1,
       "batch_size": 10,
       "language": "en",
@@ -114,10 +114,10 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "a2ece185c99442901934fbb4c5535e99ed2519f0fad7ac48d87285a4e16040a2"
+      "prompt_sha256": "8f0c3c1047687927c16e07bda52e61a2ec9be743870499e9c6b7354a0ed4fda4"
     },
     {
-      "batch_id": "options-2026-12-29-b002",
+      "batch_id": "options-2026-12-30-b002",
       "batch_index": 2,
       "batch_size": 10,
       "language": "zh",
@@ -146,10 +146,10 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "9163e2e9a662a74d8846067fb20ff9f083853465117b1feca4a5fdbc44b9bf7b"
+      "prompt_sha256": "f86040baeba24faf37c7a6a3bea0148a8d564a5fdca5a2eb721bf933c849b889"
     },
     {
-      "batch_id": "options-2026-12-29-b002",
+      "batch_id": "options-2026-12-30-b002",
       "batch_index": 2,
       "batch_size": 10,
       "language": "en",
@@ -178,10 +178,10 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "46159860d651899605692480b6fcb19f7f3d69becada440582bf560c74de6290"
+      "prompt_sha256": "569d2bcf5cf4cf1532099a0ca7971e77f6c571a2df3afd3098a7e105ecbff51a"
     },
     {
-      "batch_id": "options-2026-12-29-b003",
+      "batch_id": "options-2026-12-30-b003",
       "batch_index": 3,
       "batch_size": 10,
       "language": "zh",
@@ -210,10 +210,10 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "8f3d52531d386376ea640056443a0c49a577b7141adaaeb242db26ed1457d415"
+      "prompt_sha256": "f3bda6512dd3b22715a47a108118764f97305efdf57688ff040951e828095877"
     },
     {
-      "batch_id": "options-2026-12-29-b003",
+      "batch_id": "options-2026-12-30-b003",
       "batch_index": 3,
       "batch_size": 10,
       "language": "en",
@@ -242,10 +242,10 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "6a086f8ea457fa8b862b488c22c2cb2494c90329d3dc6989cc9721e75c7fca46"
+      "prompt_sha256": "cd801a17180661259249916311fc07c359f2f33e6f8afa0d5f6b278f590c41e7"
     },
     {
-      "batch_id": "options-2026-12-29-b004",
+      "batch_id": "options-2026-12-30-b004",
       "batch_index": 4,
       "batch_size": 10,
       "language": "zh",
@@ -266,10 +266,10 @@
         "IREN"
       ],
       "prompt": "",
-      "prompt_sha256": "367f173456b4171bb76099ac05b7f32b27b835323fdd9ccec57aa6b4d1d68f1d"
+      "prompt_sha256": "3c0b396423e92feff855dfa67af1268126446d43c8a93bc60d8aae60879377a2"
     },
     {
-      "batch_id": "options-2026-12-29-b004",
+      "batch_id": "options-2026-12-30-b004",
       "batch_index": 4,
       "batch_size": 10,
       "language": "en",
@@ -290,7 +290,7 @@
         "IREN"
       ],
       "prompt": "",
-      "prompt_sha256": "89ab93ede50d701a2b7d3fc492616aefb76e72d09535836eaa22a01e01355844"
+      "prompt_sha256": "8e1e195fbcd0dd056d90344a8f14454668d43eca77729b256c4b06166e5bf7b0"
     }
   ]
 }
