@@ -1,7 +1,7 @@
 {
-  "run_id": "3a605ead-90aa-4c71-913d-9948a40ef22f",
-  "started_at": "2026-12-31T19:40:26.936161+00:00",
-  "finished_at": "2026-12-31T19:45:23.505345+00:00",
+  "run_id": "2b494f73-235f-48d4-be68-4646451c2d66",
+  "started_at": "2026-12-31T20:40:27.160346+00:00",
+  "finished_at": "2026-12-31T20:43:46.542018+00:00",
   "tickers_attempted": [
     "GOOG",
     "BABA",
@@ -303,9 +303,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 64,
-    "misses": 28,
-    "writes": 28,
+    "hits": 42,
+    "misses": 30,
+    "writes": 30,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -326,13 +326,13 @@
     "contract": "run-timing-v1",
     "kind": "options",
     "tickers": 36,
-    "seconds": 328.3,
+    "seconds": 230.6,
     "steps": {
-      "fetch": 40.6,
-      "news_translation": 3.4,
-      "report_and_ai": 95.9,
-      "english_report": 158.9,
-      "dashboard": 29.5
+      "fetch": 53.0,
+      "news_translation": 4.3,
+      "report_and_ai": 79.7,
+      "english_report": 64.6,
+      "dashboard": 29.0
     },
     "suggested_limit_minutes": 14,
     "samples": 20

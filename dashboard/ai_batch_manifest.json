@@ -2,7 +2,7 @@
   "contract_version": "prod-ai-batch-v1",
   "market": "options",
   "report_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T19:42:42Z",
+  "generated_at_utc": "2026-12-31T20:42:39Z",
   "tickers": [
     "GOOG",
     "BABA",
@@ -82,7 +82,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "b017ca45ea0315289f06eb5e63f3d3e3aa08186321eb432f510cea3f483e9725"
+      "prompt_sha256": "3620c551fcbf51cfe9a450372bfbf2d574776756524c722855572d4c949974c1"
     },
     {
       "batch_id": "options-2026-12-31-b001",
@@ -114,7 +114,7 @@
         "COST"
       ],
       "prompt": "",
-      "prompt_sha256": "92fd0e41ba639f51aa7ffde19aec84c4347361a81213acf4b1f972a37449abce"
+      "prompt_sha256": "c7611c21936d210025e931612597e4e1716a5b1b3831d8774d7c1cd61d903697"
     },
     {
       "batch_id": "options-2026-12-31-b002",
@@ -146,7 +146,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "adf19d87ce869377cae04ac62d0adeb795c094406584b24a66f252f0d046b271"
+      "prompt_sha256": "ae3e72c3a196878d0d1dbc810d92b163bfdf8f09a405ccad7e6ccb77da6dbe99"
     },
     {
       "batch_id": "options-2026-12-31-b002",
@@ -178,7 +178,7 @@
         "INTC"
       ],
       "prompt": "",
-      "prompt_sha256": "534a3f87caded8dc6c9df668b06144bd04760435a276552b6f1a6392108de5c8"
+      "prompt_sha256": "b76d0ab51d572b7679dbd307684e86690477db2972c6ac0e805318825aa4f9f6"
     },
     {
       "batch_id": "options-2026-12-31-b003",
@@ -210,7 +210,7 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "68b06fe7ad7bb51e96e45bad5711e604b743701403875a5ac19cbe3ec31aeb7e"
+      "prompt_sha256": "f716f481779b61c8f035fb9f2a0a37df4524a697c8364e7c1ebe7ba888ac02f3"
     },
     {
       "batch_id": "options-2026-12-31-b003",
@@ -242,7 +242,7 @@
         "SNDK"
       ],
       "prompt": "",
-      "prompt_sha256": "7ad9f2525d1efdbb40282ebd1693dd68be8941e08d440b0eb198733595398484"
+      "prompt_sha256": "c84410819b17e81444f21ee053041e29e6e90038dab0eb219fe510112f395428"
     },
     {
       "batch_id": "options-2026-12-31-b004",
@@ -266,7 +266,7 @@
         "IREN"
       ],
       "prompt": "",
-      "prompt_sha256": "33c894e5816d047457d32d6f266855fce727a7fb1f933382c58698da3ba9f243"
+      "prompt_sha256": "d25f20d27b540facbca3135cb23a0331570234203b42ce316873e5748e4a3c30"
     },
     {
       "batch_id": "options-2026-12-31-b004",
@@ -290,7 +290,7 @@
         "IREN"
       ],
       "prompt": "",
-      "prompt_sha256": "f37197e9dec7b23be7a626ef66594be79666d6d6a18953ce12dce9c5d52fad9f"
+      "prompt_sha256": "bfdb33d29f99bfbd656e490c724ffd84c7e5dae53fa9d2c9257b2c1d59bd59bd"
     }
   ]
 }
